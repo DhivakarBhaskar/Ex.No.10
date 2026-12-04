@@ -13,9 +13,8 @@
 |---|---|
 | Experiment No. | 10 |
 | Date | 04-12-2026 |
-| Name | Dhivakar Bhaskar |
-| Register Number | Not provided |
-| Title | Content Creation (Reports, Articles, Case Studies and Creative Works) Using Prompt Patterns |
+| Name | Dhivakar B|
+| Register Number | 212225040075 |
 
 ## Aim
 
