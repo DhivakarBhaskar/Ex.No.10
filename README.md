@@ -13,8 +13,12 @@
 |---|---|
 | Experiment No. | 10 |
 | Date | 04-12-2026 |
-| Register Number | __________________ |
-| Name | __________________ |
+| Register Number | Not provided |
+| Name | Dhivakar Bhaskar |
+| College | Saveetha Engineering College |
+| Department | Computer Science and Engineering |
+| Graduation Year | 2029 |
+| CGPA | 8.4 |
 | Title | Content Creation (Reports, Articles, Case Studies and Creative Works) Using Prompt Patterns |
 
 ## Aim
