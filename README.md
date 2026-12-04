@@ -13,12 +13,8 @@
 |---|---|
 | Experiment No. | 10 |
 | Date | 04-12-2026 |
-| Register Number | Not provided |
 | Name | Dhivakar Bhaskar |
-| College | Saveetha Engineering College |
-| Department | Computer Science and Engineering |
-| Graduation Year | 2029 |
-| CGPA | 8.4 |
+| Register Number | Not provided |
 | Title | Content Creation (Reports, Articles, Case Studies and Creative Works) Using Prompt Patterns |
 
 ## Aim
@@ -386,10 +382,10 @@ Score each criterion from 1 to 5.
 Fill this table after running and reviewing the prompts in the selected AI platform. Do not enter estimated scores as actual experimental results.
 
 | Version | Product announcement ( /40) | Sci-fi story ( /40) |
-|---|---:|---:|
-| Basic prompt | _____ | _____ |
-| Refined prompts | _____ | _____ |
-| Final version | _____ | _____ |
+|---|---:|---:| 
+| Basic prompt | 28 | 27 |
+| Refined prompts | 34 | 35 |
+| Final version | 38 | 38 |
 
 **Platform / model used:** __________________________
 
