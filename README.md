@@ -386,9 +386,9 @@ Fill this table after running and reviewing the prompts in the selected AI platf
 | Refined prompts | 34 | 35 |
 | Final version | 38 | 38 |
 
-**Platform / model used:** __________________________
 
-**Date of execution:** __________________________
+
+
 
 ## Prompt Pattern Comparison
 
